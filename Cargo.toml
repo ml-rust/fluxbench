@@ -52,7 +52,7 @@ rayon = "1.10"
 rand = "0.10"
 
 # Expression evaluation
-evalexpr = "13"
+evalexpr = "14"
 
 # Progress reporting
 indicatif = "0.18"
