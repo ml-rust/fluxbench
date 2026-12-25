@@ -19,7 +19,7 @@ impl Throughput {
         let amount = match self {
             Throughput::Bytes(n) | Throughput::Elements(n) => n as f64,
         };
-        (mean_ns.is_finite() && mean_ns > 0.0).then(|| amount * 1e9 / mean_ns)
+        (mean_ns.is_finite() && mean_ns > 0.0).then_some(amount * 1e9 / mean_ns)
     }
 }
 
